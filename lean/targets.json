@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2873d860dc6c7cc4035307cbae4cecf300d58e64667ea4b436a4778208efa548",
-      "source": {
-        "revision": "a1e43fcbdf15adf8bc54e57a3c604420541a0d9a",
-        "path": "README.md",
-        "sha256": "8b783fbece4b6e2cd8584860b88eb6699bbf3b433d989d17b2344764e626fc93",
-        "authors": [
-          "Guillaume Aubrun"
-        ],
-        "locator": "Section 12.2, item (1), page 59, final sentence, quadratic bound in parentheses",
-        "prior_credit": "Aubrun and Bai separated the positive and completely positive cases in dimension two. Vats credits Aubrun with the general question and gives a finite bound in every dimension and growth estimates under extra assumptions."
-      },
       "reading": {
         "en": {
           "statement": "Is there a positive integer $C$ such that, for every integer $d\\ge 6$, every primitive positive complex linear map on $M_d(\\mathbb C)$ has primitivity index at most $C d^2$?",
@@ -35,7 +23,43 @@
           "title": "复矩阵正映射本原指数的二次上界",
           "value": "已知下界按维数的平方增长。这一问题将判明能否得到增长阶相同的统一上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Five is excluded and six included. A rank one projection shows that iteration zero cannot suffice. The test excludes the zero input. The zero map is positive and fails primitivity at the identity for every positive iterate.",
+        "correspondence": {
+          "conclusion": "One positive integer coefficient times the square of the dimension suffices for all primitive positive maps in every dimension at least six.",
+          "correspondence": "A supremum is bounded exactly when every index is bounded. The minimum good iterate is at most a bound exactly when some good iterate lies within it. The iterate precedes the input quantifier. Round a positive constant upward to an integer. If an asymptotic bound starts later, use Corollary 7.2 to enlarge the constant for the finitely many smaller dimensions. The converse is immediate.",
+          "definitions": "Section 1 defines the maximum as a supremum over all primitive positive maps. A positive map preserves positive semidefiniteness. The index is the first positive iterate sending every nonzero positive semidefinite matrix to a positive definite matrix.",
+          "hypotheses": "The maps are complex linear on full square matrix algebras. The heading points to a difficult remaining class. The supremum in the question uses the unrestricted definition from page two. Complete positivity, decomposability, scaling, trace preservation and preservation of the identity are never assumed.",
+          "reviewer": "site-review-jakpcUlgAFJ8QoShe33MdLoiSOPuqm6K3vP9PWwGMHc",
+          "scope": "This point treats the degree two estimate. Its failure need not preclude a higher degree.",
+          "source_statement": "The parenthetical question in item one asks for a quadratic upper bound on the maximal exponent of the complex positive semidefinite cone from dimension six onward."
+        },
+        "dependencies": "Mathlib matrix positivity, complex order, linear maps and function iteration. Section 1 gives the index convention. Theorem 7.1 and Corollary 7.2 give finiteness in each fixed dimension.",
+        "domains": "Natural dimensions starting at six, complex matrices indexed by Fin d, complex linear endomorphisms and positive integer iterates. Matrix positivity uses the complex order on real values of Hermitian forms.",
+        "evidence": {
+          "audit_sha256": "5b40b1aac0ae9f661ec4f97e57125bf31cfae794dbd9e8f60fe52cec093f7af8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "53784a597e6cab0626fee52b83da3a537a0fb07acbb9e6524cbec8804b21c3f5"
+        },
+        "nonvacuity": "The map taking a matrix to its trace times the identity is complex linear and works in one step because a nonzero positive semidefinite matrix has strictly positive trace. The identity map fails on a rank one projection.",
+        "preparer": "site-publication-a1e43fcbdf15adf8bc54e57a3c604420541a0d9a",
+        "reviewer": "site-review-jakpcUlgAFJ8QoShe33MdLoiSOPuqm6K3vP9PWwGMHc",
+        "source_sha256": "8b783fbece4b6e2cd8584860b88eb6699bbf3b433d989d17b2344764e626fc93",
+        "target_digest": "2873d860dc6c7cc4035307cbae4cecf300d58e64667ea4b436a4778208efa548"
+      },
+      "source": {
+        "authors": [
+          "Guillaume Aubrun"
+        ],
+        "locator": "Section 12.2, item (1), page 59, final sentence, quadratic bound in parentheses",
+        "path": "README.md",
+        "prior_credit": "Aubrun and Bai separated the positive and completely positive cases in dimension two. Vats credits Aubrun with the general question and gives a finite bound in every dimension and growth estimates under extra assumptions.",
+        "revision": "a1e43fcbdf15adf8bc54e57a3c604420541a0d9a",
+        "sha256": "8b783fbece4b6e2cd8584860b88eb6699bbf3b433d989d17b2344764e626fc93"
+      },
+      "state": "ready",
+      "target_digest": "2873d860dc6c7cc4035307cbae4cecf300d58e64667ea4b436a4778208efa548"
     }
   }
 }

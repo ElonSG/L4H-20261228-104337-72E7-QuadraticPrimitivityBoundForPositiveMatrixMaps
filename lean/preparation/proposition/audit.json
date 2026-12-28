@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the first eligible size the displayed bound is thirty-six times the constant.",
+      "clause": "growth",
+      "conclusion": "The target asks for the particular quadratic order mentioned in parentheses.",
+      "definitions": "The product of the positive constant and the squared dimension is the uniform quadratic bound.",
+      "dependencies": "A real big-O constant can be replaced by a larger positive integer. Any finite prefix above dimension six can be absorbed using Corollary 7.2.",
+      "hypotheses": "The constants do not depend on the dimension, the map or a witness for primitivity.",
+      "nonvacuity": "At dimension six the map twice transposition plus trace times identity sends every nonzero positive semidefinite matrix to a positive definite matrix in one step.",
+      "quantifiers": "One positive constant is chosen before dimension and the map. The power is fixed at two.",
+      "scope_and_credit": "Vats poses the restricted dimension-tail question in Section 12.2 and credits Aubrun with the general growth problem on page two. Aubrun and Bai Theorem 9 gives the separate dimension-two values.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero inputs are excluded, and iterate zero is explicitly forbidden. A nonzero rank-one projector is a relevant test input.",
+      "clause": "exponent",
+      "conclusion": "An admissible iterate at most the bound exists exactly when the least admissible iterate is at most the bound.",
+      "definitions": "Positive semidefiniteness defines positivity, and positive definiteness after a positive iterate witnesses primitivity.",
+      "dependencies": "Matrix.PosSemidef and Matrix.PosDef supply the two cone predicates. Well-ordering of the natural numbers gives the finite minimum once a primitive iterate exists.",
+      "hypotheses": "The target imposes no Kraus representation, unitality, trace preservation, decomposability or operator scaling.",
+      "nonvacuity": "The dimension-six witness is inside the positive domain. Its amplified image of the unnormalized maximally entangled projector is twice the flip plus the identity, which has eigenvalue negative one on an antisymmetric vector. It is therefore outside the completely positive domain.",
+      "quantifiers": "For each primitive positive complex-linear map, a single admissible iterate works for every nonzero positive semidefinite input.",
+      "scope_and_credit": "Aubrun and Bai Theorem 9 distinguishes the completely positive and positive exponents in dimension two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension six is included. Earlier low-dimensional results concern sizes below this formalization's cutoff.",
+      "clause": "dimension",
+      "conclusion": "The bound applies uniformly on the full dimension tail and includes indecomposable maps without a scaling condition.",
+      "definitions": "The matrix space is indexed by two copies of the finite type of cardinality d over the complex numbers.",
+      "dependencies": "Corollary 7.2 supplies per-dimension finiteness. Its binomial upper bound does not supply a uniform polynomial estimate.",
+      "hypotheses": "The literal cone maximum in the final sentence concerns all positive maps on this cone. The heading identifies the hard subclass.",
+      "nonvacuity": "At dimension six the map twice transposition plus trace times identity sends every nonzero positive semidefinite matrix to a positive definite matrix in one step.",
+      "quantifiers": "The quantifier covers every integer dimension at least six and then every primitive positive map in that dimension.",
+      "scope_and_credit": "Vats poses the restricted dimension-tail question in Section 12.2 and credits Aubrun with the general growth problem on page two. Aubrun and Bai Theorem 9 gives the separate dimension-two values.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "53784a597e6cab0626fee52b83da3a537a0fb07acbb9e6524cbec8804b21c3f5",
+  "repository": "lean4human/L4H-20261228-104337-72E7-QuadraticPrimitivityBoundForPositiveMatrixMaps",
+  "reviewer_operation": "site-review-jakpcUlgAFJ8QoShe33MdLoiSOPuqm6K3vP9PWwGMHc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The three audited fragments specify the uniform growth rate, the least strictly positive iterate on all nonzero positive semidefinite inputs, and the complete tail of dimensions. Positivity, primitivity and the complex matrix space have exactly the domains from Sections 1 and 12.2. The heading describes the difficult class, and the displayed cone maximum quantifies over all primitive positive maps.",
+  "source_digest": "8b783fbece4b6e2cd8584860b88eb6699bbf3b433d989d17b2344764e626fc93",
+  "target_id": "proposition"
+}

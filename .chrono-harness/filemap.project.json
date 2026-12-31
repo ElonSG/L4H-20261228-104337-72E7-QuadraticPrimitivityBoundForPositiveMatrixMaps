@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "path": ".chrono-harness/filemap.project.json",
+      "owner": "maintenance",
+      "surface": "judge-policy",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {
+        "role": "data",
+        "roots": []
+      }
+    },
+    {
+      "path": "docs/research/adjoint-congruence/AdjointCongruence.lean",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [
+        {
+          "kind": "runtime-input",
+          "to": "file:docs/research/adjoint-congruence/replay.sh"
+        }
+      ],
+      "verification": {
+        "role": "data",
+        "roots": []
+      }
+    },
+    {
+      "path": "docs/research/adjoint-congruence/README.md",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {
+        "role": "data",
+        "roots": []
+      }
+    },
+    {
+      "path": "docs/research/adjoint-congruence/replay.sh",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {
+        "role": "data",
+        "roots": []
+      }
+    }
+  ]
+}

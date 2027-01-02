@@ -1,0 +1,4 @@
+'PositiveMapRange.top_of_stalled_blocks' depends on axioms: [propext, Quot.sound]
+'PositiveMapRange.exponential_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveMapRange.ratio_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveMapRange.geometric_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
